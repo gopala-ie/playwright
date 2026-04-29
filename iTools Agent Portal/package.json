@@ -1,0 +1,30 @@
+{
+  "name": "itools-agent-portal-automation",
+  "version": "1.0.0",
+  "description": "Playwright + Cucumber + TypeScript automation for iTools Agent Portal",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:chromium": "BROWSER=chromium cucumber-js",
+    "test:firefox": "BROWSER=firefox cucumber-js",
+    "test:webkit": "BROWSER=webkit cucumber-js",
+    "test:headed": "HEADLESS=false cucumber-js",
+    "test:login": "cucumber-js --tags @login",
+    "test:traveler": "cucumber-js --tags @traveler",
+    "test:requestq": "cucumber-js --tags @requestq",
+    "test:isearch": "cucumber-js --tags @isearch",
+    "test:pnr": "cucumber-js --tags @pnr",
+    "postinstall": "playwright install"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.44.0",
+    "playwright": "^1.44.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.8.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5",
+    "multiple-cucumber-html-reporter": "^3.7.0"
+  }
+}
